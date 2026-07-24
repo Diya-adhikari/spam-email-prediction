@@ -1,14 +1,7 @@
-Spam Email Prediction  
-Project Overview : This project builds a machine learning model to classify emails as **Spam** or **Not Spam**.
-It uses text preprocessing and classification algorithms to detect unwanted or malicious emails, helping improve email filtering systems. 
+ # 📧 Email Spam Detection using Machine Learning
 
-📈 Results
-Accuracy: ~90% (based on test set)
-Confusion Matrix: Shows correct vs incorrect classifications
-Classification Report: Precision, Recall, F1-score for Spam and Not Spam
+## 📌 Project Overview
+This project implements a **Spam Email Classification Model** using **TF-IDF vectorization** and a **Naive Bayes classifier**.  
+The goal is to automatically classify emails as **Spam** or **Not Spam** based on their textual content.
 
-Example metrics:
-
-Not Spam → Precision: 0.89, Recall: 1.00, F1-score: 0.94
-Spam → Precision: 1.00, Recall: 0.38, F1-score: 0.55
-Overall Accuracy → 0.90
+---
